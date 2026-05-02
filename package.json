@@ -1,0 +1,35 @@
+{
+  "name": "marketplace",
+  "version": "1.0.0",
+  "description": "ITELECT 3 Midterm Exam - Marketplace",
+  "license": "ISC",
+  "author": "Jane Allyson L. Paray",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start:dev": "npx nodemon server.js",
+    "start:prod": " cross-env NODE_ENV=production node server.js",
+    "debug": "ndb server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^7.0.0",
+    "express": "^4.22.1",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.3.2",
+    "helmet": "^8.1.0",
+    "hpp": "^0.2.3",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "nodemailer": "^8.0.5",
+    "nodemon": "^3.1.14",
+    "slugify": "^1.6.8",
+    "validator": "^13.15.35",
+    "xss-clean": "^0.1.4"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "mongodb": "^7.1.0",
+    "mongoose": "^9.2.4"
+  }
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "name": "The Seven Husbands of Evelyn Hugo",
+    "price": 800,
+    "category": "Books",
+    "description": "The Seven Husbands of Evelyn Hugo is a historical drama novel by American novelist Taylor Jenkins Reid.",
+    "seller": "Maria Lopez",
+    "postedDate": "2024-06-10T14:00:00Z"
+  },
+  {
+    "name": "Six of Crows",
+    "price": 750,
+    "category": "Books",
+    "description": "Six of Crows is a 2015 fantasy novel by American author Leigh Bardugo. It is the first book in the Grisha trilogy.",
+    "seller": "Jose Cruz",
+    "postedDate": "2024-06-12T09:00:00Z"
+  },
+  {
+    "name": "The Count of Monte Cristo",
+    "price": 1000,
+    "category": "Books",
+    "description": "The Count of Monte Cristo is an adventure novel by French author Alexandre Dumas. It is a tale of revenge and redemption set in early 19th-century France.",
+    "seller": "Ana Garcia",
+    "postedDate": "2024-06-14T16:00:00Z"
+  },
+  {
+    "name": "Mockingjay",
+    "price": 1000,
+    "category": "Books",
+    "description": "Mockingjay is a 2010 dystopian young adult fiction novel by American author Suzanne Collins. It is chronologically the last installment of The Hunger Games series, following 2008's The Hunger Games and 2009's Catching Fire",
+    "seller": "Poppy Fernandez",
+    "postedDate": "2024-06-16T11:00:00Z"
+  },
+  {
+    "name": "Pride and Prejudice",
+    "price": 800,
+    "category": "Books",
+    "description": "Pride and Prejudice is the second published novel by English author Jane Austen, written when she was aged 20–21, and later published in 1813.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-18T13:00:00Z"
+  },
+  {
+    "name": "To Kill a Mockingbird",
+    "price": 750,
+    "category": "Books",
+    "description": "A classic novel by Harper Lee about racial injustice and moral growth in the American South.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-20T15:00:00Z"
+  },
+  {
+    "name": "The Great Gatsby",
+    "price": 680,
+    "category": "Books",
+    "description": "A novel by F. Scott Fitzgerald that explores themes of wealth, love, and the American Dream during the Jazz Age.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-15T10:30:00Z"
+  },
+  {
+    "name": "1984",
+    "price": 720,
+    "category": "Books",
+    "description": "George Orwell's dystopian novel depicting a totalitarian society ruled by surveillance and propaganda.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-17T12:45:00Z"
+  },
+  {
+    "name": "The Hobbit",
+    "price": 850,
+    "category": "Books",
+    "description": "J.R.R. Tolkien's fantasy adventure about Bilbo Baggins and his quest to reclaim a lost dwarf kingdom.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-19T14:20:00Z"
+  },
+  {
+    "name": "Moby Dick",
+    "price": 790,
+    "category": "Books",
+    "description": "Herman Melville's epic tale of Captain Ahab's obsessive hunt for the legendary white whale.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-21T16:00:00Z"
+  },
+  {
+    "name": "The Catcher in the Rye",
+    "price": 700,
+    "category": "Books",
+    "description": "J.D. Salinger's coming-of-age novel following Holden Caulfield's experiences in New York City.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-22T11:30:00Z"
+  },
+  {
+    "name": "The Alchemist",
+    "price": 820,
+    "category": "Books",
+    "description": "Paulo Coelho's inspirational story about a young shepherd pursuing his dreams and destiny.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-23T09:00:00Z"
+  },
+  {
+    "name": "The Lord of the Rings",
+    "price": 1200,
+    "category": "Books",
+    "description": "An epic fantasy trilogy by J.R.R. Tolkien about the quest to destroy the One Ring and defeat evil.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-24T14:00:00Z"
+  },
+  {
+    "name": "The Book Thief",
+    "price": 830,
+    "category": "Books",
+    "description": "Markus Zusak's historical novel narrated by Death, telling the story of a young girl in Nazi Germany.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-25T16:00:00Z"
+  },
+  {
+    "name": "Little Women",
+    "price": 760,
+    "category": "Books",
+    "description": "Louisa May Alcott's beloved novel about the lives and struggles of the four March sisters.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-26T10:30:00Z",
+    "premiumProducts": true
+  },
+  {
+    "name": "The Chronicles of Narnia",
+    "price": 900,
+    "category": "Books",
+    "description": "C.S. Lewis's fantasy series about children who discover a magical world through a wardrobe.",
+    "seller": "Allyson Davison",
+    "postedDate": "2024-06-27T12:45:00Z"
+  },
+  {
+    "name": "Deadline",
+    "price": 250,
+    "category": "Album",
+    "description": "A music album made by BLACKPINK, featuring a collection of songs that showcase their signature style and versatility.",
+    "seller": "Anthony Davis",
+    "postedDate": "2024-06-28T14:20:00Z"
+  },
+  {
+    "name": "Interstellar",
+    "price": 900,
+    "category": "DVD",
+    "description": "Christopher Nolan's epic science fiction film about a journey through space and time.",
+    "seller": "Mika Reyes",
+    "postedDate": "2024-06-29T16:00:00Z"
+  },
+  {
+    "name": "Barbie",
+    "price": 800,
+    "category": "DVD",
+    "description": "A live-action film based on the iconic Barbie doll, exploring themes of identity and self-discovery.",
+    "seller": "Frank Smith",
+    "postedDate": "2024-06-30T11:30:00Z"
+  },
+  {
+    "name": "The Album",
+    "price": 950,
+    "category": "Album",
+    "description": "A music album featuring a collection of songs by various artists, showcasing a range of genres and styles.",
+    "seller": "Jennie Kim",
+    "postedDate": "2024-07-01T09:00:00Z"
+  }
+]
